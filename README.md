@@ -1,4 +1,4 @@
-#  Otimização de Rotas para Visitas de Vendas Externas (VRPTW)
+#  Otimização de Rotas para Visitas de Vendas Externas em Recife: Um Modelo VRPTW com Janelas de Atendimento, Duração de Reuniões e Limite de Jornada
 
 Código do artigo **"Otimização de Rotas para Visitas de Vendas Externas com Restrições de Janela de Tempo (VRPTW)"**, da disciplina de Projetos de Otimização (UFRPE).
 
